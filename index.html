@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot Panel · แผงคุม Z4Bot หลายจอ</title>
+<meta name="description" content="ดาวน์โหลด Bot Panel แผงคุม Z4Bot หลายจอในหน้าต่างเดียว ติดตั้งคลิกเดียว">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#172040;--soft:#46527a;--blue:#2563eb;--green:#15803d;--bg:#e6edff;--card:#fff;--line:#c3d0f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Leelawadee UI","Noto Sans Thai",Thonburi,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 56px}
+header{display:flex;gap:18px;align-items:center}
+header img{width:72px;height:72px}
+h1{margin:0;font-size:44px;line-height:1.2;color:var(--blue)}
+h2{font-size:26px;margin:48px 0 14px}
+.lead{font-size:21px;margin:18px 0 26px;max-width:36em}
+.get{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 28px;border-radius:16px;background:var(--green);color:#fff;text-decoration:none;font-size:24px;font-weight:700}
+.get:hover{background:#116632}.get:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.get small{font-size:17px;font-weight:400}
+.shot{display:block;width:100%;height:auto;margin-top:28px;border-radius:12px;border:1px solid var(--line)}
+ol{margin:0;padding:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;position:relative;padding:4px 0 18px 58px}
+ol li::before{content:counter(n);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700;display:grid;place-items:center}
+.does{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:0}
+.does div{background:var(--card);border-radius:14px;padding:16px 20px}
+.does dt{font-weight:700;color:var(--c)}.does dd{margin:2px 0 0;color:var(--soft);font-size:17px}
+.know{background:var(--card);border-radius:14px;padding:18px 24px 18px 44px;margin:0}
+.know li{margin:6px 0}
+footer{margin-top:36px;color:var(--soft);font-size:15px}
+code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:520px){h1{font-size:34px}.get{font-size:21px;padding:18px 20px}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><h1>Bot Panel</h1></header>
+<p class="lead">คุม Z4Bot หลายจอจากหน้าต่างเดียว เริ่ม หยุด ดูของ และเดลไอเทม โดยไม่ต้องสลับทีละหน้าต่าง</p>
+<a class="get" href="BotPanel-Setup.exe" download>ดาวน์โหลดตัวติดตั้ง<small>.exe · เวอร์ชัน 1.0.0 · 15.3 MB</small></a>
+<img class="shot" src="panel.png" width="1460" height="880" alt="หน้าจัดการจอของ Bot Panel แสดงสามจอ พร้อมสเตมินา ใบดัน ใบบวก กันแตก และ Zen">
+
+<h2>ติดตั้ง</h2>
+<ol>
+<li>เปิดไฟล์ <b>BotPanel-Setup.exe</b> แล้วกด <b>ติดตั้ง</b> ไม่ต้องลงโปรแกรมอื่นเพิ่ม</li>
+<li>ถ้า Windows เตือน ให้กด <b>ข้อมูลเพิ่มเติม</b> แล้ว <b>เรียกใช้ต่อไป</b> ที่เตือนเพราะไฟล์นี้ยังไม่มีลายเซ็นดิจิทัล</li>
+<li>เปิด Bot Panel แล้วเลือกไฟล์ <b>Z4Bot.exe</b> หรือ <b>Z4Bot_V2.exe</b> ของคุณครั้งเดียว</li>
+<li>ติ๊กจอ แล้วกด <b>เริ่ม Auto</b> วิธีใช้ที่เหลืออยู่ในปุ่ม <b>วิธีใช้</b> ด้านบนของโปรแกรม</li>
+</ol>
+
+<h2>ทำอะไรได้</h2>
+<dl class="does">
+<div style="--c:#1d4ed8"><dt>จัดการทุกจอ</dt><dd>เริ่ม หยุด จบรอบแล้วหยุด เปลี่ยนโปรไฟล์ เรียงหน้าต่าง</dd></div>
+<div style="--c:#b91c1c"><dt>ยอดไอเทม</dt><dd>ใบบวก กันแตก ใบดัน และ Zen ของทุกตัวละคร พร้อมประวัติ</dd></div>
+<div style="--c:#b84309"><dt>เดลไอเทม</dt><dd>ใช้คำสั่งเดลของบอท ไม่ดึงเมาส์ ถามก่อนยืนยัน (บอท 1.0.0.99 ขึ้นไป)</dd></div>
+<div style="--c:#7c3aed"><dt>สคริปต์</dt><dd>เขียน ใช้แม่แบบ ตรวจจุดเสี่ยง และตั้งเวลารัน</dd></div>
+<div style="--c:#be185d"><dt>ดูจากเครื่องอื่น</dt><dd>ดูภาพและสั่งจออีกเครื่องในวงแลนเดียวกันด้วยโค้ดส่วนตัว</dd></div>
+<div style="--c:#0f766e"><dt>เตือนเมื่อมีปัญหา</dt><dd>รอบค้าง สเตมินาหมด แจ้งในแผงหรือ Telegram</dd></div>
+</dl>
+
+<h2>ควรรู้ก่อนใช้</h2>
+<ul class="know">
+<li>ใช้กับ Windows 10 และ 11 แบบ 64 บิต</li>
+<li>ต้องมี Z4Bot และไลเซนส์ของคุณเอง โปรแกรมนี้ไม่มีบอทแถมมา และไม่ยุ่งกับไลเซนส์</li>
+<li>Bot Panel ทำขึ้นเอง ไม่เกี่ยวข้องกับผู้พัฒนา Z4Bot, Genix Z4 Control หรือผู้ให้บริการเกม</li>
+<li>การใช้บอทอาจผิดกฎของเกม และทำให้บัญชีถูกระงับได้</li>
+<li>คำสั่งเดลยังใหม่ ให้กด “ทดลอง” ก่อนทุกครั้ง ของที่โอนแล้วเอาคืนไม่ได้</li>
+</ul>
+<footer>ตรวจไฟล์ที่โหลดได้ด้วย SHA-256:<br><code>271998ba98625a025d7544e8232ac792e460be3642d1cd5c28426d1669c36d14</code><br>โปรแกรมเช็กเวอร์ชันใหม่จากหน้านี้ตอนเปิด และไม่ส่งข้อมูลของคุณมาที่เว็บ</footer>
+</main>
+</body>
+</html>
